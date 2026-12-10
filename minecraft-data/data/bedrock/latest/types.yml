@@ -3310,9 +3310,12 @@ DataStorePrimitiveValue:
       1: bool
       2: string
    _: type ?
-      if double: double_value: lf64
-      if bool: bool_value: bool
-      if string: string_value: string
+      if double:
+         double_value: lf64
+      if bool:
+         bool_value: bool
+      if string:
+         string_value: string
 
 DataStoreUpdate:
    variable_name: string
