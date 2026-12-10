@@ -1,0 +1,524 @@
+#Auto-generated from proto.yml, do not modify
+!import: types.yml
+mcpe_packet:
+   name: varint =>
+      0x01: login
+      0x02: play_status
+      0x03: server_to_client_handshake
+      0x04: client_to_server_handshake
+      0x05: disconnect
+      0x06: resource_packs_info
+      0x07: resource_pack_stack
+      0x08: resource_pack_client_response
+      0x09: text
+      0x0a: set_time
+      0x0b: start_game
+      0x0c: add_player
+      0x0d: add_entity
+      0x0e: remove_entity
+      0x0f: add_item_entity
+      0x11: take_item_entity
+      0x12: move_entity
+      0x13: move_player
+      0x14: rider_jump
+      0x15: update_block
+      0x16: add_painting
+      0x17: tick_sync
+      0x18: level_sound_event_old
+      0x19: level_event
+      0x1a: block_event
+      0x1b: entity_event
+      0x1c: mob_effect
+      0x1d: update_attributes
+      0x1e: inventory_transaction
+      0x1f: mob_equipment
+      0x20: mob_armor_equipment
+      0x21: interact
+      0x22: block_pick_request
+      0x23: entity_pick_request
+      0x24: player_action
+      0x26: hurt_armor
+      0x27: set_entity_data
+      0x28: set_entity_motion
+      0x29: set_entity_link
+      0x2a: set_health
+      0x2b: set_spawn_position
+      0x2c: animate
+      0x2d: respawn
+      0x2e: container_open
+      0x2f: container_close
+      0x30: player_hotbar
+      0x31: inventory_content
+      0x32: inventory_slot
+      0x33: container_set_data
+      0x34: crafting_data
+      0x35: crafting_event
+      0x36: gui_data_pick_item
+      0x37: adventure_settings
+      0x38: block_entity_data
+      0x39: player_input
+      0x3a: level_chunk
+      0x3b: set_commands_enabled
+      0x3c: set_difficulty
+      0x3d: change_dimension
+      0x3e: set_player_game_type
+      0x3f: player_list
+      0x40: simple_event
+      0x41: event
+      0x42: spawn_experience_orb
+      0x43: clientbound_map_item_data
+      0x44: map_info_request
+      0x45: request_chunk_radius
+      0x46: chunk_radius_update
+      0x48: game_rules_changed
+      0x49: camera
+      0x4a: boss_event
+      0x4b: show_credits
+      0x4c: available_commands
+      0x4d: command_request
+      0x4e: command_block_update
+      0x4f: command_output
+      0x50: update_trade
+      0x51: update_equipment
+      0x52: resource_pack_data_info
+      0x53: resource_pack_chunk_data
+      0x54: resource_pack_chunk_request
+      0x55: transfer
+      0x56: play_sound
+      0x57: stop_sound
+      0x58: set_title
+      0x59: add_behavior_tree
+      0x5a: structure_block_update
+      0x5b: show_store_offer
+      0x5c: purchase_receipt
+      0x5d: player_skin
+      0x5e: sub_client_login
+      0x5f: initiate_web_socket_connection
+      0x60: set_last_hurt_by
+      0x61: book_edit
+      0x62: npc_request
+      0x63: photo_transfer
+      0x64: modal_form_request
+      0x65: modal_form_response
+      0x66: server_settings_request
+      0x67: server_settings_response
+      0x68: show_profile
+      0x69: set_default_game_type
+      0x6a: remove_objective
+      0x6b: set_display_objective
+      0x6c: set_score
+      0x6d: lab_table
+      0x6e: update_block_synced
+      0x6f: move_entity_delta
+      0x70: set_scoreboard_identity
+      0x71: set_local_player_as_initialized
+      0x72: update_soft_enum
+      0x73: network_stack_latency
+      0x75: script_custom_event
+      0x76: spawn_particle_effect
+      0x77: available_entity_identifiers
+      0x78: level_sound_event_v2
+      0x79: network_chunk_publisher_update
+      0x7a: biome_definition_list
+      0x7b: level_sound_event
+      0x7c: level_event_generic
+      0x7d: lectern_update
+      0x7e: video_stream_connect
+      0x81: client_cache_status
+      0x82: on_screen_texture_animation
+      0x83: map_create_locked_copy
+      0x84: structure_template_data_export_request
+      0x85: structure_template_data_export_response
+      0x86: update_block_properties
+      0x87: client_cache_blob_status
+      0x88: client_cache_miss_response
+      0x89: education_settings
+      0x8a: emote
+      0x8b: multiplayer_settings
+      0x8c: settings_command
+      0x8d: anvil_damage
+      0x8e: completed_using_item
+      0x8f: network_settings
+      0x90: player_auth_input
+      0x91: creative_content
+      0x92: player_enchant_options
+      0x93: item_stack_request
+      0x94: item_stack_response
+      0x95: player_armor_damage
+      0x96: code_builder
+      0x97: update_player_game_type
+      0x98: emote_list
+      0x9a: position_tracking_db_request
+      0x99: position_tracking_db_broadcast
+      0x9b: debug_info
+      0x9c: packet_violation_warning
+      0x9d: motion_prediction_hints
+      0x9e: animate_entity
+      0x9f: camera_shake
+      0xa0: player_fog
+      0xa1: correct_player_move_prediction
+      0xa2: item_registry
+      0xa3: filter_text_packet
+      0xa4: primitive_shapes
+      0xa5: sync_entity_property
+      0xa8: simulation_type
+      0xa9: npc_dialogue
+      0xaa: edu_uri_resource_packet
+      0xab: create_photo
+      0xac: update_subchunk_blocks
+      0xad: photo_info_request
+      0xae: subchunk
+      0xaf: subchunk_request
+      0xb0: client_start_item_cooldown
+      0xb1: script_message
+      0xb2: code_builder_source
+      0xb3: ticking_areas_load_status
+      0xb4: dimension_data
+      0xb5: agent_action
+      0xb6: change_mob_property
+      0xb7: lesson_progress
+      0xb8: request_ability
+      0xb9: request_permissions
+      0xba: toast_request
+      0xbb: update_abilities
+      0xbc: update_adventure_settings
+      0xbd: death_info
+      0xbe: editor_network
+      0xbf: feature_registry
+      0xc0: server_stats
+      0xc1: request_network_settings
+      0xc2: game_test_request
+      0xc3: game_test_results
+      0xc4: update_client_input_locks
+      0xc5: client_cheat_ability
+      0xc6: camera_presets
+      0xc7: unlocked_recipes
+      0x12c: camera_instruction
+      0x12d: compressed_biome_definitions
+      0x12e: trim_data
+      0x12f: open_sign
+      0x130: agent_animation
+      0x131: refresh_entitlements
+      0x132: toggle_crafter_slot_request
+      0x133: set_player_inventory_options
+      0x134: set_hud
+      0x135: award_achievement
+      0x10: server_post_move
+      0x136: clientbound_close_form
+      0x138: serverbound_loading_screen
+      0x139: jigsaw_structure_data
+      0x13a: current_structure_feature
+      0x13b: serverbound_diagnostics
+      0x13c: camera_aim_assist
+      0x13d: container_registry_cleanup
+      0x13e: movement_effect
+      0x13f: set_movement_authority
+      0x140: camera_aim_assist_presets
+      0x141: client_camera_aim_assist
+      0x142: client_movement_prediction_sync
+      0x143: update_client_options
+      0x144: player_video_capture
+      0x145: player_update_entity_overrides
+      0x146: player_location
+      0x147: clientbound_controls_scheme
+      0x148: server_script_debug_drawer
+      0x149: serverbound_pack_setting_change
+      0x14a: clientbound_data_store
+      0x14b: graphics_override_parameter
+      0x14c: serverbound_data_store
+      0x14d: clientbound_data_driven_ui_show_screen
+      0x14e: clientbound_data_driven_ui_close_screen
+      0x14f: clientbound_data_driven_ui_reload
+      0x150: clientbound_texture_shift
+      0x151: voxel_shapes
+      0x152: camera_spline
+      0x153: camera_aim_assist_actor_priority
+      0x154: resource_packs_ready_for_validation
+      0x155: locator_bar
+      0x156: party_changed
+      0x157: serverbound_data_driven_screen_closed
+      0x158: sync_world_clocks
+      0x159: clientbound_attribute_layer_sync
+      0x15a: server_store_info
+      0x15b: server_presence_info
+      0x15c: clientbound_update_sound_data
+      0x15d: send_party_destination_cookie
+      0x15e: party_destination_cookie_response
+      0x15f: set_player_furnace_options
+      0x160: record_started
+      0x161: clientbound_matchmaking_state
+      0x162: serverbound_stonecutter_set_recipe
+      0x163: clientbound_stonecutter_set_recipe
+      0x164: serverbound_matchmaking_cancel
+      0x165: set_passenger_of_block
+      0x166: serverbound_cursor_item_drag
+      0x167: clientbound_play_audio_content
+      0x168: serverbound_register_audio_content
+      0x169: chat
+      0x16a: serverbound_request_online_music_playback
+      0x16b: clientbound_online_music_playback_response
+      0x16c: player_toggle_armor_visibility_request
+      0x16d: clientbound_music_playback_failure
+      0x16e: virtual_container_open
+      0x16f: virtual_container_close
+
+   params: name ?
+      if login: packet_login
+      if play_status: packet_play_status
+      if server_to_client_handshake: packet_server_to_client_handshake
+      if client_to_server_handshake: packet_client_to_server_handshake
+      if disconnect: packet_disconnect
+      if resource_packs_info: packet_resource_packs_info
+      if resource_pack_stack: packet_resource_pack_stack
+      if resource_pack_client_response: packet_resource_pack_client_response
+      if text: packet_text
+      if set_time: packet_set_time
+      if start_game: packet_start_game
+      if add_player: packet_add_player
+      if add_entity: packet_add_entity
+      if remove_entity: packet_remove_entity
+      if add_item_entity: packet_add_item_entity
+      if take_item_entity: packet_take_item_entity
+      if move_entity: packet_move_entity
+      if move_player: packet_move_player
+      if rider_jump: packet_rider_jump
+      if update_block: packet_update_block
+      if add_painting: packet_add_painting
+      if tick_sync: packet_tick_sync
+      if level_sound_event_old: packet_level_sound_event_old
+      if level_event: packet_level_event
+      if block_event: packet_block_event
+      if entity_event: packet_entity_event
+      if mob_effect: packet_mob_effect
+      if update_attributes: packet_update_attributes
+      if inventory_transaction: packet_inventory_transaction
+      if mob_equipment: packet_mob_equipment
+      if mob_armor_equipment: packet_mob_armor_equipment
+      if interact: packet_interact
+      if block_pick_request: packet_block_pick_request
+      if entity_pick_request: packet_entity_pick_request
+      if player_action: packet_player_action
+      if hurt_armor: packet_hurt_armor
+      if set_entity_data: packet_set_entity_data
+      if set_entity_motion: packet_set_entity_motion
+      if set_entity_link: packet_set_entity_link
+      if set_health: packet_set_health
+      if set_spawn_position: packet_set_spawn_position
+      if animate: packet_animate
+      if respawn: packet_respawn
+      if container_open: packet_container_open
+      if container_close: packet_container_close
+      if player_hotbar: packet_player_hotbar
+      if inventory_content: packet_inventory_content
+      if inventory_slot: packet_inventory_slot
+      if container_set_data: packet_container_set_data
+      if crafting_data: packet_crafting_data
+      if crafting_event: packet_crafting_event
+      if gui_data_pick_item: packet_gui_data_pick_item
+      if adventure_settings: packet_adventure_settings
+      if block_entity_data: packet_block_entity_data
+      if player_input: packet_player_input
+      if level_chunk: packet_level_chunk
+      if set_commands_enabled: packet_set_commands_enabled
+      if set_difficulty: packet_set_difficulty
+      if change_dimension: packet_change_dimension
+      if set_player_game_type: packet_set_player_game_type
+      if player_list: packet_player_list
+      if simple_event: packet_simple_event
+      if event: packet_event
+      if spawn_experience_orb: packet_spawn_experience_orb
+      if clientbound_map_item_data: packet_clientbound_map_item_data
+      if map_info_request: packet_map_info_request
+      if request_chunk_radius: packet_request_chunk_radius
+      if chunk_radius_update: packet_chunk_radius_update
+      if game_rules_changed: packet_game_rules_changed
+      if camera: packet_camera
+      if boss_event: packet_boss_event
+      if show_credits: packet_show_credits
+      if available_commands: packet_available_commands
+      if command_request: packet_command_request
+      if command_block_update: packet_command_block_update
+      if command_output: packet_command_output
+      if update_trade: packet_update_trade
+      if update_equipment: packet_update_equipment
+      if resource_pack_data_info: packet_resource_pack_data_info
+      if resource_pack_chunk_data: packet_resource_pack_chunk_data
+      if resource_pack_chunk_request: packet_resource_pack_chunk_request
+      if transfer: packet_transfer
+      if play_sound: packet_play_sound
+      if stop_sound: packet_stop_sound
+      if set_title: packet_set_title
+      if add_behavior_tree: packet_add_behavior_tree
+      if structure_block_update: packet_structure_block_update
+      if show_store_offer: packet_show_store_offer
+      if purchase_receipt: packet_purchase_receipt
+      if player_skin: packet_player_skin
+      if sub_client_login: packet_sub_client_login
+      if initiate_web_socket_connection: packet_initiate_web_socket_connection
+      if set_last_hurt_by: packet_set_last_hurt_by
+      if book_edit: packet_book_edit
+      if npc_request: packet_npc_request
+      if photo_transfer: packet_photo_transfer
+      if modal_form_request: packet_modal_form_request
+      if modal_form_response: packet_modal_form_response
+      if server_settings_request: packet_server_settings_request
+      if server_settings_response: packet_server_settings_response
+      if show_profile: packet_show_profile
+      if set_default_game_type: packet_set_default_game_type
+      if remove_objective: packet_remove_objective
+      if set_display_objective: packet_set_display_objective
+      if set_score: packet_set_score
+      if lab_table: packet_lab_table
+      if update_block_synced: packet_update_block_synced
+      if move_entity_delta: packet_move_entity_delta
+      if set_scoreboard_identity: packet_set_scoreboard_identity
+      if set_local_player_as_initialized: packet_set_local_player_as_initialized
+      if update_soft_enum: packet_update_soft_enum
+      if network_stack_latency: packet_network_stack_latency
+      if script_custom_event: packet_script_custom_event
+      if spawn_particle_effect: packet_spawn_particle_effect
+      if available_entity_identifiers: packet_available_entity_identifiers
+      if level_sound_event_v2: packet_level_sound_event_v2
+      if network_chunk_publisher_update: packet_network_chunk_publisher_update
+      if biome_definition_list: packet_biome_definition_list
+      if level_sound_event: packet_level_sound_event
+      if level_event_generic: packet_level_event_generic
+      if lectern_update: packet_lectern_update
+      if video_stream_connect: packet_video_stream_connect
+      if client_cache_status: packet_client_cache_status
+      if on_screen_texture_animation: packet_on_screen_texture_animation
+      if map_create_locked_copy: packet_map_create_locked_copy
+      if structure_template_data_export_request: packet_structure_template_data_export_request
+      if structure_template_data_export_response: packet_structure_template_data_export_response
+      if update_block_properties: packet_update_block_properties
+      if client_cache_blob_status: packet_client_cache_blob_status
+      if client_cache_miss_response: packet_client_cache_miss_response
+      if education_settings: packet_education_settings
+      if emote: packet_emote
+      if multiplayer_settings: packet_multiplayer_settings
+      if settings_command: packet_settings_command
+      if anvil_damage: packet_anvil_damage
+      if completed_using_item: packet_completed_using_item
+      if network_settings: packet_network_settings
+      if player_auth_input: packet_player_auth_input
+      if creative_content: packet_creative_content
+      if player_enchant_options: packet_player_enchant_options
+      if item_stack_request: packet_item_stack_request
+      if item_stack_response: packet_item_stack_response
+      if player_armor_damage: packet_player_armor_damage
+      if code_builder: packet_code_builder
+      if update_player_game_type: packet_update_player_game_type
+      if emote_list: packet_emote_list
+      if position_tracking_db_request: packet_position_tracking_db_request
+      if position_tracking_db_broadcast: packet_position_tracking_db_broadcast
+      if debug_info: packet_debug_info
+      if packet_violation_warning: packet_packet_violation_warning
+      if motion_prediction_hints: packet_motion_prediction_hints
+      if animate_entity: packet_animate_entity
+      if camera_shake: packet_camera_shake
+      if player_fog: packet_player_fog
+      if correct_player_move_prediction: packet_correct_player_move_prediction
+      if item_registry: packet_item_registry
+      if filter_text_packet: packet_filter_text_packet
+      if primitive_shapes: packet_primitive_shapes
+      if sync_entity_property: packet_sync_entity_property
+      if simulation_type: packet_simulation_type
+      if npc_dialogue: packet_npc_dialogue
+      if edu_uri_resource_packet: packet_edu_uri_resource_packet
+      if create_photo: packet_create_photo
+      if update_subchunk_blocks: packet_update_subchunk_blocks
+      if photo_info_request: packet_photo_info_request
+      if subchunk: packet_subchunk
+      if subchunk_request: packet_subchunk_request
+      if client_start_item_cooldown: packet_client_start_item_cooldown
+      if script_message: packet_script_message
+      if code_builder_source: packet_code_builder_source
+      if ticking_areas_load_status: packet_ticking_areas_load_status
+      if dimension_data: packet_dimension_data
+      if agent_action: packet_agent_action
+      if change_mob_property: packet_change_mob_property
+      if lesson_progress: packet_lesson_progress
+      if request_ability: packet_request_ability
+      if request_permissions: packet_request_permissions
+      if toast_request: packet_toast_request
+      if update_abilities: packet_update_abilities
+      if update_adventure_settings: packet_update_adventure_settings
+      if death_info: packet_death_info
+      if editor_network: packet_editor_network
+      if feature_registry: packet_feature_registry
+      if server_stats: packet_server_stats
+      if request_network_settings: packet_request_network_settings
+      if game_test_request: packet_game_test_request
+      if game_test_results: packet_game_test_results
+      if update_client_input_locks: packet_update_client_input_locks
+      if client_cheat_ability: packet_client_cheat_ability
+      if camera_presets: packet_camera_presets
+      if unlocked_recipes: packet_unlocked_recipes
+      if camera_instruction: packet_camera_instruction
+      if compressed_biome_definitions: packet_compressed_biome_definitions
+      if trim_data: packet_trim_data
+      if open_sign: packet_open_sign
+      if agent_animation: packet_agent_animation
+      if refresh_entitlements: packet_refresh_entitlements
+      if toggle_crafter_slot_request: packet_toggle_crafter_slot_request
+      if set_player_inventory_options: packet_set_player_inventory_options
+      if set_hud: packet_set_hud
+      if award_achievement: packet_award_achievement
+      if server_post_move: packet_server_post_move
+      if clientbound_close_form: packet_clientbound_close_form
+      if serverbound_loading_screen: packet_serverbound_loading_screen
+      if jigsaw_structure_data: packet_jigsaw_structure_data
+      if current_structure_feature: packet_current_structure_feature
+      if serverbound_diagnostics: packet_serverbound_diagnostics
+      if camera_aim_assist: packet_camera_aim_assist
+      if container_registry_cleanup: packet_container_registry_cleanup
+      if movement_effect: packet_movement_effect
+      if set_movement_authority: packet_set_movement_authority
+      if camera_aim_assist_presets: packet_camera_aim_assist_presets
+      if client_camera_aim_assist: packet_client_camera_aim_assist
+      if client_movement_prediction_sync: packet_client_movement_prediction_sync
+      if update_client_options: packet_update_client_options
+      if player_video_capture: packet_player_video_capture
+      if player_update_entity_overrides: packet_player_update_entity_overrides
+      if player_location: packet_player_location
+      if clientbound_controls_scheme: packet_clientbound_controls_scheme
+      if server_script_debug_drawer: packet_server_script_debug_drawer
+      if serverbound_pack_setting_change: packet_serverbound_pack_setting_change
+      if clientbound_data_store: packet_clientbound_data_store
+      if graphics_override_parameter: packet_graphics_override_parameter
+      if serverbound_data_store: packet_serverbound_data_store
+      if clientbound_data_driven_ui_show_screen: packet_clientbound_data_driven_ui_show_screen
+      if clientbound_data_driven_ui_close_screen: packet_clientbound_data_driven_ui_close_screen
+      if clientbound_data_driven_ui_reload: packet_clientbound_data_driven_ui_reload
+      if clientbound_texture_shift: packet_clientbound_texture_shift
+      if voxel_shapes: packet_voxel_shapes
+      if camera_spline: packet_camera_spline
+      if camera_aim_assist_actor_priority: packet_camera_aim_assist_actor_priority
+      if resource_packs_ready_for_validation: packet_resource_packs_ready_for_validation
+      if locator_bar: packet_locator_bar
+      if party_changed: packet_party_changed
+      if serverbound_data_driven_screen_closed: packet_serverbound_data_driven_screen_closed
+      if sync_world_clocks: packet_sync_world_clocks
+      if clientbound_attribute_layer_sync: packet_clientbound_attribute_layer_sync
+      if server_store_info: packet_server_store_info
+      if server_presence_info: packet_server_presence_info
+      if clientbound_update_sound_data: packet_clientbound_update_sound_data
+      if send_party_destination_cookie: packet_send_party_destination_cookie
+      if party_destination_cookie_response: packet_party_destination_cookie_response
+      if set_player_furnace_options: packet_set_player_furnace_options
+      if record_started: packet_record_started
+      if clientbound_matchmaking_state: packet_clientbound_matchmaking_state
+      if serverbound_stonecutter_set_recipe: packet_serverbound_stonecutter_set_recipe
+      if clientbound_stonecutter_set_recipe: packet_clientbound_stonecutter_set_recipe
+      if serverbound_matchmaking_cancel: packet_serverbound_matchmaking_cancel
+      if set_passenger_of_block: packet_set_passenger_of_block
+      if serverbound_cursor_item_drag: packet_serverbound_cursor_item_drag
+      if clientbound_play_audio_content: packet_clientbound_play_audio_content
+      if serverbound_register_audio_content: packet_serverbound_register_audio_content
+      if chat: packet_chat
+      if serverbound_request_online_music_playback: packet_serverbound_request_online_music_playback
+      if clientbound_online_music_playback_response: packet_clientbound_online_music_playback_response
+      if player_toggle_armor_visibility_request: packet_player_toggle_armor_visibility_request
+      if clientbound_music_playback_failure: packet_clientbound_music_playback_failure
+      if virtual_container_open: packet_virtual_container_open
+      if virtual_container_close: packet_virtual_container_close
